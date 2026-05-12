@@ -1,5 +1,5 @@
 # 💫 About Me:
-🤳🏻 I’m currently working on Realtime FSL Interpreter<br><br>🧑🏻‍💻 I’m currently working on an AI Based Trip Planner<br><br>🧑🏻‍💻 I’m currently working on Threatlook's AI integration<br><br>💻 Take a look at my portfolio https://ejvelasco.netlify.app/<br><br>⚡ Fun fact Fun fact I lift full stacks by day💪🏻 then code full stack by night💻
+🤳🏻 I’m currently working on an AI Powered Mobile App<br><br>🧑🏻‍💻 I’m currently working on Threatlook's AI integration<br><br>💻 Take a look at my portfolio https://ejvelasco.netlify.app/<br><br>⚡ Fun fact Fun fact I lift full stacks by day💪🏻 then code full stack by night💻
 
 
 ## 🌐 Socials:
